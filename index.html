@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>爱芙朗 AIFULANG｜胶原绷带，拒绝松泡｜原辰温颜</title>
-<meta name="description" content="爱芙朗（Aifulang）是原辰温颜主打的 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，国械注准20243131626。胶原绷带，拒绝松泡；不必再害怕馒化。适用范围：皮下组织注射填充，以纠正中重度鼻唇沟皱纹。">
+<title>爱芙朗 AIFULANG｜胶原绷带，拒绝松泡</title>
+<meta name="description" content="爱芙朗（Aifulang）是 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，国械注准20243131626。胶原绷带，拒绝松泡；不必再害怕馒化。适用范围：皮下组织注射填充，以纠正中重度鼻唇沟皱纹。">
 <meta name="theme-color" content="#060505">
 <meta property="og:title" content="爱芙朗 AIFULANG｜胶原绷带，拒绝松泡">
-<meta property="og:description" content="喜欢精致，也喜欢自己的样子。原辰温颜 · 爱芙朗 · 胶原绷带。" />
+<meta property="og:description" content="喜欢精致，也喜欢自己的样子。爱芙朗 · 胶原绷带。" />
 <meta property="og:type" content="product">
 <style>
   :root{
@@ -22,12 +22,13 @@
     --apricot:#e7b78a;
     --line:rgba(201,163,92,.26);
     --line-soft:rgba(201,163,92,.12);
-    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
     --display:"PingFang SC","Hiragino Sans GB","Yuanti SC","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif; /* 录音要求：无衬线、圆润、不带笔锋 */
-    --sans:"PingFang SC","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    --sans:var(--display);
     --latin:"Cormorant Garamond","Didot","Bodoni 72","Times New Roman",Georgia,serif;
     --ease:cubic-bezier(.2,.7,.2,1);
-    --pad:clamp(88px,11vw,154px);
+    --pad:clamp(76px,9vw,132px);
+    --gutter:clamp(20px,6vw,112px);
+    --content:min(1216px,calc(100% - var(--gutter) - var(--gutter)));
   }
   *,*::before,*::after{box-sizing:border-box}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
@@ -50,7 +51,7 @@
   /* 导航 */
   .nav{position:fixed;left:0;right:0;top:0;z-index:80;transition:background .5s var(--ease),border-color .5s;border-bottom:1px solid transparent}
   .nav.scrolled{background:rgba(6,5,5,.68);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom-color:var(--line-soft)}
-  .nav-in{width:min(1320px,92vw);margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .nav-in{width:var(--content);margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
   .brand{display:flex;align-items:baseline;gap:12px;min-width:0}
   .brand b{font-family:var(--display);font-weight:400;font-size:19px;letter-spacing:.22em;color:var(--gold-hi)}
   .brand span{font-family:var(--latin);font-size:10px;letter-spacing:.42em;color:var(--muted)}
@@ -62,15 +63,15 @@
   .draft{font-size:10px;letter-spacing:.24em;color:var(--gold);border:1px solid var(--line);padding:5px 12px;border-radius:999px;background:rgba(201,163,92,.05);white-space:nowrap}
 
   main{position:relative;z-index:1}
-  .wrap{width:min(1220px,88vw);margin:0 auto}
+  .wrap{width:var(--content);margin:0 auto}
   .section{padding:var(--pad) 0;position:relative}
   .eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.4em;color:var(--gold);text-transform:uppercase}
   .eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
   .eyebrow .no{font-family:var(--latin);font-size:13px;letter-spacing:.2em;color:var(--gold-hi)}
   .eyebrow.center{justify-content:center}
   .eyebrow.center::before{display:none}
-  h2.title{font-family:var(--display);font-weight:400;font-size:clamp(32px,4.4vw,60px);line-height:1.34;letter-spacing:.07em;margin:24px 0 22px;
-    background:linear-gradient(180deg,#fbf4e4 18%,#dcbb7b 60%,#a9854a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h2.title{font-family:var(--display);font-weight:400;font-size:clamp(29px,3.65vw,54px);line-height:1.34;letter-spacing:.038em;margin:22px 0 20px;
+    color:var(--ink)}
   h2.title.center{text-align:center}
   .lede{max-width:56ch;color:var(--ink2);font-size:clamp(15px,1.22vw,17px);line-height:2.05;font-weight:300}
   .fine{font-size:12px;color:var(--muted);letter-spacing:.06em;line-height:1.9}
@@ -81,34 +82,29 @@
   .img-reveal{clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path 1.4s var(--ease),transform 1.8s var(--ease);transition-delay:var(--d,0ms)}
   .img-reveal.in{clip-path:inset(0 0 0 0);transform:scale(1)}
 
-  /* HERO */
-  .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px 0 90px}
-  .hero-glow{position:absolute;left:-10%;top:10%;width:60vw;height:60vw;border-radius:50%;filter:blur(110px);opacity:.38;pointer-events:none;
-    background:conic-gradient(from 200deg at 50% 50%,#1d1207,#d9b879 16%,#46301a 34%,#f6e0b0 48%,#2c1d0d 62%,#b78f52 78%,#1a1007)}
-    animation:spin 60s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .hero-media{position:absolute;right:0;top:0;bottom:0;width:57%;pointer-events:none;
-    -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.5) 15%,#000 38%),linear-gradient(to bottom,#000 70%,transparent 100%);
-    mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.5) 15%,#000 38%),linear-gradient(to bottom,#000 70%,transparent 100%);
+  /* HERO · 墨色留白承字，香槟金留给织带 */
+  .hero{position:relative;isolation:isolate;min-height:max(650px,100svh);display:grid;align-items:center;overflow:hidden;padding:116px 0 100px;background:#080706}
+  .hero-glow{position:absolute;inset:10% 28% 2% 0;pointer-events:none;
+    background:radial-gradient(ellipse at 49% 54%,rgba(148,101,47,.13),transparent 63%)}
+  .hero-media{position:absolute;z-index:0;right:0;top:0;bottom:0;width:61%;pointer-events:none;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 35%),linear-gradient(180deg,#000 78%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0%,#000 35%),linear-gradient(180deg,#000 78%,transparent 100%);
     -webkit-mask-composite:source-in;mask-composite:intersect}
-  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:54% 38%;filter:saturate(1.02) contrast(1.02);transform:scale(1.04);animation:kenburns 22s ease-in-out infinite alternate}
-  @keyframes kenburns{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.1) translate3d(-1.2%,-1%,0)}}
-  .hero-inner{position:relative;z-index:2;width:min(1320px,92vw);margin:0 auto}
-  .hero-copy{max-width:720px}
-  .hero-eyebrow{font-size:11px;letter-spacing:.5em;color:var(--gold);margin-bottom:34px}
-  .hero h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,5.4vw,86px);line-height:1.3;letter-spacing:.06em;white-space:nowrap;
-    background:linear-gradient(180deg,#fff8e7 6%,#ecd19a 42%,#bf9754 78%,#7f6030);-webkit-background-clip:text;background-clip:text;color:transparent;
-    filter:drop-shadow(0 10px 46px rgba(201,163,92,.22))}
-  .hero-sub{margin-top:30px;font-family:var(--display);font-size:clamp(18px,2vw,27px);letter-spacing:.16em;color:var(--ink)}
-  .hero-sub-sep{color:var(--gold);opacity:.5;margin:0 .7em;font-size:.7em;vertical-align:.12em}
-  .hero-rule{width:76px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:30px 0 22px}
-  .hero-lead{max-width:47ch;color:var(--ink2);font-size:15px;line-height:2;letter-spacing:.04em;text-wrap:pretty}
-  .hero-meta{margin-top:32px;font-size:11px;letter-spacing:.22em;color:var(--muted);line-height:2}
-  .hero-meta i{font-style:normal;color:rgba(201,163,92,.6);margin:0 8px}
-  .hero-en{position:absolute;right:4vw;bottom:28px;font-family:var(--latin);font-size:10px;letter-spacing:.5em;color:rgba(243,217,164,.42);z-index:2}
-  .scroll-hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:10px;letter-spacing:.4em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px;z-index:2}
-  .scroll-hint::after{content:"";width:1px;height:42px;background:linear-gradient(180deg,var(--gold),transparent);animation:drip 2.6s ease-in-out infinite}
-  @keyframes drip{0%{transform:scaleY(.2);transform-origin:top;opacity:0}40%{opacity:1}100%{transform:scaleY(1);transform-origin:top;opacity:0}}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:55% 40%;filter:saturate(.84) brightness(.84)}
+  .hero-inner{position:relative;z-index:2;width:var(--content);margin:0 auto}
+  .hero-copy{max-width:760px}
+  .hero-eyebrow{display:flex;align-items:center;gap:13px;margin-bottom:25px;font-size:11px;letter-spacing:.28em;color:#d5b778}
+  .hero-eyebrow::before{content:"";flex:0 0 25px;height:1px;background:#a8854e}
+  .hero h1{font-family:var(--display);font-weight:400;font-size:clamp(42px,5.1vw,76px);line-height:1.19;letter-spacing:.015em;white-space:nowrap;color:#f0dfba}
+  .hero-sub{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:12px;row-gap:4px;margin-top:23px;font-family:var(--display);font-size:clamp(15px,1.23vw,18px);font-weight:400;letter-spacing:.07em;color:var(--ink2);line-height:1.65}
+  .hero-sub-note{color:#b2a18a;font-size:.83em;letter-spacing:.03em}
+  .hero-rule{width:84px;height:1px;background:linear-gradient(90deg,#bc9758,rgba(188,151,88,.12));margin:31px 0 20px}
+  .hero-lead{max-width:27em;color:#c3b59f;font-size:14px;line-height:1.95;letter-spacing:.025em;text-wrap:pretty}
+  .hero-meta{margin-top:19px;font-size:11px;letter-spacing:.06em;color:#a69880;line-height:1.8;max-width:43em}
+  .hero-meta i{font-style:normal;color:#ae905a;margin:0 6px}
+  .hero-en{position:absolute;right:max(var(--gutter),calc((100% - 1216px)/2));bottom:26px;font-family:var(--latin);font-size:10px;letter-spacing:.37em;color:rgba(243,217,164,.58);z-index:2}
+  .scroll-hint{position:absolute;left:max(var(--gutter),calc((100% - 1216px)/2));bottom:24px;font-size:10px;letter-spacing:.24em;color:#a69880;display:flex;align-items:center;gap:10px;z-index:2}
+  .scroll-hint::after{content:"";width:30px;height:1px;background:linear-gradient(90deg,#b08b51,transparent)}
 
   /* 宣言 */
   .manifesto{text-align:center;overflow:hidden}
@@ -117,8 +113,9 @@
   .manifesto .big em{font-style:normal;position:relative;white-space:nowrap}
   .manifesto .big em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
   .manifesto .lede{margin:38px auto 0;text-align:center;max-width:48ch}
-  .aes-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:38px}
-  .aes-tags span{font-size:11px;letter-spacing:.26em;color:var(--gold);border:1px solid var(--line);padding:7px 16px;border-radius:999px;background:rgba(6,5,5,.35)}
+  .aes-tags{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:min(100%,25rem);margin:34px auto 0;padding:12px 0;border-block:1px solid var(--line-soft)}
+  .aes-tags span{font-size:11px;letter-spacing:.13em;color:#c8ad7c}
+  .aes-tags span + span{border-inline-start:1px solid var(--line-soft)}
 
   /* 名字 */
   .name-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(36px,6vw,90px);align-items:center;margin-top:6px}
@@ -152,7 +149,7 @@
   .chapter p{font-size:14px;line-height:2.05;color:var(--ink2)}
   .chapters-fine{margin-top:30px}
 
-  .more-imgs{width:min(1220px,88vw);margin:0 auto}
+  .more-imgs{width:var(--content);margin:0 auto}
   .more-imgs summary{cursor:pointer;list-style:none;font-size:11px;letter-spacing:.3em;color:var(--gold);padding:20px 0;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;align-items:center}
   .more-imgs summary::-webkit-details-marker{display:none}
   .more-imgs summary::after{content:"＋";font-size:15px;color:var(--gold);letter-spacing:0}
@@ -260,7 +257,7 @@
   .to-top{display:inline-block;margin-top:30px;font-size:11px;letter-spacing:.34em;color:var(--gold);padding-bottom:6px;border-bottom:1px solid var(--line)}
 
   footer{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,transparent,rgba(201,163,92,.035));position:relative;z-index:1}
-  .foot-in{width:min(1220px,88vw);margin:0 auto;padding:66px 0 32px}
+  .foot-in{width:var(--content);margin:0 auto;padding:66px 0 32px}
   .foot-top{display:grid;grid-template-columns:1.4fr .7fr .7fr;gap:40px;align-items:start}
   .foot-brand b{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.22em;color:var(--gold-hi);display:block}
   .foot-brand span{font-family:var(--latin);font-size:11px;letter-spacing:.46em;color:var(--muted);display:block;margin-top:8px}
@@ -272,8 +269,8 @@
   .foot-note p{max-width:80ch}
 
   @media (max-width:1020px){
-    .hero-media{width:66%;opacity:.72}
-    .hero-copy{max-width:540px}
+    .hero-media{width:67%;opacity:.76}
+    .hero-copy{max-width:100%}
     .name-grid,.product-grid{grid-template-columns:1fr;gap:44px}
     .cocoon-fig{order:-1;max-width:520px}
     .moments-grid{grid-template-columns:repeat(2,1fr)}
@@ -285,11 +282,27 @@
     .nav-links{display:none}
   }
   @media (max-width:640px){
-    .hero{padding:104px 0 80px}
-    .hero-media{width:100%;opacity:.56;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.5) 24%,#000 58%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.5) 24%,#000 58%,transparent 100%)}
-    .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,5,5,.46) 0%,rgba(6,5,5,.32) 40%,rgba(6,5,5,.92) 100%)}
-    .hero h1{font-size:clamp(34px,9.4vw,50px);letter-spacing:.02em;padding-left:.02em;white-space:normal;line-height:1.38}
-    .hero-sub{letter-spacing:.1em;line-height:1.7}
+    :root{--pad:74px;--gutter:clamp(20px,6vw,30px)}
+    .nav-in{height:58px}
+    .hero{min-height:0;align-items:start;padding:clamp(224px,66vw,365px) 0 58px;border-bottom:1px solid var(--line-soft)}
+    .hero-glow{inset:0;opacity:.65}
+    .hero-media{inset:20px 0 auto;width:100%;height:clamp(290px,83vw,414px);opacity:.87;
+      -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 57%,transparent 100%);
+      mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 57%,transparent 100%)}
+    .hero-media img{object-position:57% 39%}
+    .hero::after{content:"";position:absolute;inset:0 0 auto;height:90px;z-index:1;pointer-events:none;background:linear-gradient(#080706,transparent)}
+    .hero-eyebrow{margin-bottom:14px;font-size:10px;letter-spacing:.18em;gap:9px}
+    .hero-eyebrow::before{flex-basis:18px}
+    .hero h1{font-size:clamp(27px,8.9vw,45px);letter-spacing:0;line-height:1.23}
+    .hero-sub{margin-top:15px;font-size:14px;gap:4px 8px}
+    .hero-sub-note{font-size:11px}
+    .hero-rule{width:59px;margin:21px 0 14px}
+    .hero-lead{font-size:13px;line-height:1.85}
+    .hero-meta{margin-top:14px;font-size:10px;letter-spacing:0}
+    .hero-jumps{gap:5px 12px;margin-top:16px;font-size:11px}
+    .hero-jumps > span{flex-basis:100%}
+    .hero-jumps a{display:inline-flex;align-items:center;min-height:32px}
+    .scroll-hint{display:none}
     .hero-en{display:none}
     .brand span{display:none}
     .draft{font-size:9px;padding:4px 9px;letter-spacing:.14em}
@@ -302,7 +315,6 @@
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .hero-glow,.hero-media img,.scroll-hint::after{animation:none}
     .reveal{opacity:1;transform:none;filter:none;transition:none}
     .img-reveal{clip-path:none;transform:none;transition:none}
   }
@@ -321,7 +333,7 @@
     {"@type":"PropertyValue","name":"适用范围","value":"该产品用于皮下组织注射填充，以纠正中重度鼻唇沟皱纹"},
     {"@type":"PropertyValue","name":"生产许可证编号","value":"鲁药监械生产许20240088号"}
   ],
-  "description":"爱芙朗（Aifulang）为注射用聚己内酯微球面部填充剂，Ⅲ类医疗器械，由原辰温颜主推。「胶原绷带」是原辰温颜为爱芙朗联合方案起的名字，取绷带承托、兜住的比喻，并非成分说明。"
+  "description":"爱芙朗（Aifulang）为注射用聚己内酯微球面部填充剂，Ⅲ类医疗器械。「胶原绷带」是爱芙朗联合方案的名字，取绷带承托、兜住的比喻，并非成分说明。"
 }
 </script>
 <script type="application/ld+json">
@@ -329,17 +341,17 @@
   "@context":"https://schema.org",
   "@type":"FAQPage",
   "mainEntity":[
-    {"@type":"Question","name":"爱芙朗是什么？","acceptedAnswer":{"@type":"Answer","text":"爱芙朗（Aifulang）是原辰温颜主打的 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，属Ⅲ类医疗器械，国械注准20243131626，注册人及生产企业为山东采采医疗科技有限公司。"}},
-    {"@type":"Question","name":"「胶原绷带」是什么意思？","acceptedAnswer":{"@type":"Answer","text":"「胶原绷带」是原辰温颜为爱芙朗联合方案起的名字，借绷带「承托、兜住」的形象。绷带只是名字的比喻，不是敷料，也不是成分说明；具体方案与成分以说明书和医生面诊为准。"}},
+    {"@type":"Question","name":"爱芙朗是什么？","acceptedAnswer":{"@type":"Answer","text":"爱芙朗（Aifulang）是 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，属Ⅲ类医疗器械，国械注准20243131626，注册人及生产企业为山东采采医疗科技有限公司。"}},
+    {"@type":"Question","name":"「胶原绷带」是什么意思？","acceptedAnswer":{"@type":"Answer","text":"「胶原绷带」是爱芙朗联合方案的名字，借绷带「承托、兜住」的形象。绷带只是名字的比喻，不是敷料，也不是成分说明；具体方案与成分以说明书和医生面诊为准。"}},
     {"@type":"Question","name":"爱芙朗是怎么工作的？","acceptedAnswer":{"@type":"Answer","text":"爱芙朗由聚己内酯（PCL）微球与凝胶载体组成；具体组成、作用机制与代谢方式以说明书为准，本页不作延伸推断。"}},
     {"@type":"Question","name":"爱芙朗的获批适用范围是什么？","acceptedAnswer":{"@type":"Answer","text":"按包装标签与注册证：该产品用于皮下组织注射填充，以纠正中重度鼻唇沟皱纹。是否适合及具体方案须由执业医师面诊评估。"}},
     {"@type":"Question","name":"怎么确认是正规的爱芙朗？","acceptedAnswer":{"@type":"Answer","text":"核对包装上的通用名「注射用聚己内酯微球面部填充剂」、规格「I型 0.5ml/支」、注册证号「国械注准20243131626」及注册人/生产企业「山东采采医疗科技有限公司」，并可在国家药监局数据库检索注册证号。"}},
     {"@type":"Question","name":"面诊前可以先准备什么？","acceptedAnswer":{"@type":"Answer","text":"素颜到院，带上既往医美经历与过敏史；提前想好你最想留住的 1–2 个瞬间，面诊时直接告诉医生。"}},
-    {"@type":"Question","name":"爱芙朗和「胶原绷带」是什么关系？","acceptedAnswer":{"@type":"Answer","text":"爱芙朗是产品品牌，是注射的那支器械；「胶原绷带」是原辰温颜为爱芙朗联合方案起的名字。方案以爱芙朗为核心，是否搭配其他产品由医生面诊定制；「绷带」是比喻，不是注册名。"}},
+    {"@type":"Question","name":"爱芙朗和「胶原绷带」是什么关系？","acceptedAnswer":{"@type":"Answer","text":"爱芙朗是产品品牌，是注射的那支器械；「胶原绷带」是爱芙朗联合方案的名字。方案以爱芙朗为核心，是否搭配其他产品由医生面诊定制；「绷带」是比喻，不是注册名。"}},
     {"@type":"Question","name":"「胶原绷带」是贴的吗？","acceptedAnswer":{"@type":"Answer","text":"按包装标签，爱芙朗是注射用聚己内酯微球面部填充剂，用于皮下组织注射填充；「绷带」只是方案名的比喻，不是敷料。具体使用以说明书和医生面诊为准。"}},
     {"@type":"Question","name":"爱芙朗和玻尿酸有什么区别？","acceptedAnswer":{"@type":"Answer","text":"两者是不同类别：爱芙朗是聚己内酯（PCL）微球面部填充剂；玻尿酸（透明质酸钠）是另一类填充材料。方案中是否搭配其他产品，由医生面诊决定。"}},
-    {"@type":"Question","name":"「胶原绷带」和普通填充有什么区别？","acceptedAnswer":{"@type":"Answer","text":"普通填充多指把凹陷直接填起来的思路；原辰的「胶原绷带」是一套以爱芙朗为核心的联合方案。是否搭配其他产品、如何搭配，由医生面诊定制；具体方案与适合度由医生面诊评估，本页不与其他产品作对比。"}},
-    {"@type":"Question","name":"原辰温颜是谁？","acceptedAnswer":{"@type":"Answer","text":"原辰温颜是位于连云港的医疗美容机构，为爱芙朗与「胶原绷带」方案提供面诊评估、方案设计与随访服务；具体院区、地址、医师资质以院内公示为准。"}},
+    {"@type":"Question","name":"「胶原绷带」和普通填充有什么区别？","acceptedAnswer":{"@type":"Answer","text":"普通填充多指把凹陷直接填起来的思路；「胶原绷带」是一套以爱芙朗为核心的联合方案。是否搭配其他产品、如何搭配，由医生面诊定制；具体方案与适合度由医生面诊评估，本页不与其他产品作对比。"}},
+    {"@type":"Question","name":"爱芙朗是哪家公司生产的？","acceptedAnswer":{"@type":"Answer","text":"按包装标签与注册证：注册人及生产企业为山东采采医疗科技有限公司，注册证号 国械注准20243131626，属境内生产的Ⅲ类医疗器械。品牌与商标权属另以权利文件为准。"}},
     {"@type":"Question","name":"爱芙朗是国产还是进口？","acceptedAnswer":{"@type":"Answer","text":"按包装标签与注册证：注册人及生产企业为山东采采医疗科技有限公司（境内），注册证号 国械注准 20243131626，属境内注册的Ⅲ类医疗器械。品牌与商标权属另以权利文件为准。"}},
     {"@type":"Question","name":"爱芙朗是几类医疗器械？","acceptedAnswer":{"@type":"Answer","text":"按注册证编号「国械注准 20243131626」，属Ⅲ类医疗器械；具体分类与范围可在国家药监局医疗器械数据库核对注册证。"}},
     {"@type":"Question","name":"爱芙朗由谁操作？","acceptedAnswer":{"@type":"Answer","text":"按包装标签，它是注射用医疗器械，用于皮下组织注射填充；由执业医师按说明书与面诊情况操作。本页不提供用法、剂量或疗程。"}},
@@ -356,10 +368,9 @@
   "@type":"WebPage",
   "name":"爱芙朗 AIFULANG｜胶原绷带，拒绝松泡",
   "inLanguage":"zh-CN",
-  "description":"爱芙朗（Aifulang）是原辰温颜主打的 PCL 微球面部填充产品，「胶原绷带」是原辰温颜为爱芙朗联合方案起的名字。",
-  "keywords":"爱芙朗是什么,爱芙朗什么材料,爱芙朗是正规产品吗,爱芙朗哪家公司生产,爱芙朗是国产还是进口,爱芙朗是几类医疗器械,爱芙朗什么规格,爱芙朗和胶原绷带是什么关系,爱芙朗怎么核对注册证,爱芙朗由谁操作,爱芙朗适用范围是什么,爱芙朗能维持多久,爱芙朗打完会肿吗,爱芙朗有副作用吗,爱芙朗和玻尿酸有什么区别,注射用聚己内酯微球面部填充剂是什么,胶原绷带是什么,胶原绷带是贴的吗,胶原绷带含胶原蛋白吗,鼻唇沟皱纹适合吗,胶原绷带和普通填充的区别,PCL微球填充是什么,连云港爱芙朗,连云港胶原绷带,原辰温颜怎么样,原辰温颜是哪里,面诊前要准备什么",
-  "about":[{"@type":"MedicalDevice","name":"注射用聚己内酯微球面部填充剂"},{"@type":"Thing","name":"爱芙朗"},{"@type":"Thing","name":"胶原绷带"}],
-  "publisher":{"@type":"MedicalBusiness","name":"原辰温颜","areaServed":"连云港"}
+  "description":"爱芙朗（Aifulang）是 PCL 微球面部填充产品，「胶原绷带」是爱芙朗联合方案的名字。",
+  "keywords":"爱芙朗是什么,爱芙朗什么材料,爱芙朗是正规产品吗,爱芙朗哪家公司生产,爱芙朗是国产还是进口,爱芙朗是几类医疗器械,爱芙朗什么规格,爱芙朗和胶原绷带是什么关系,爱芙朗怎么核对注册证,爱芙朗由谁操作,爱芙朗适用范围是什么,爱芙朗能维持多久,爱芙朗打完会肿吗,爱芙朗有副作用吗,爱芙朗和玻尿酸有什么区别,注射用聚己内酯微球面部填充剂是什么,胶原绷带是什么,胶原绷带是贴的吗,胶原绷带含胶原蛋白吗,鼻唇沟皱纹适合吗,胶原绷带和普通填充的区别,PCL微球填充是什么,爱芙朗是哪家公司生产的,爱芙朗由谁操作,面诊前要准备什么",
+  "about":[{"@type":"MedicalDevice","name":"注射用聚己内酯微球面部填充剂"},{"@type":"Thing","name":"爱芙朗"},{"@type":"Thing","name":"胶原绷带"}]
 }
 </script>
 </head>
@@ -379,7 +390,7 @@
       <a href="#visit">面诊</a>
       <a href="#faq">问答</a>
     </nav>
-    <span class="draft">设计送审 · v1.1</span>
+    <span class="draft">设计送审 · 不可上线</span>
   </div>
 </header>
 
@@ -393,9 +404,9 @@
     </div>
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="hero-eyebrow reveal">原辰温颜 · 爱芙朗 AIFULANG</p>
+        <p class="hero-eyebrow reveal">爱芙朗 AIFULANG · 胶原绷带</p>
         <h1 class="reveal" style="--d:120ms">胶原绷带，拒绝松泡</h1>
-        <p class="hero-sub reveal" style="--d:240ms">不必再害怕馒化<span class="hero-sub-sep">·</span>喜欢精致，也喜欢自己的样子。</p>
+        <p class="hero-sub reveal" style="--d:240ms"><span>不必再害怕馒化</span><span class="hero-sub-note">喜欢精致，也喜欢自己的样子。</span></p>
         <div class="hero-rule reveal" style="--d:320ms"></div>
         <p class="hero-lead reveal" style="--d:380ms">爱芙朗的方案，我们叫它「胶原绷带」。不喧哗，不过度——把力气用在恰到好处的地方，剩下的交给时间。</p>
         <p class="hero-meta reveal" style="--d:460ms">注射用聚己内酯微球面部填充剂<i>·</i>国械注准 20243131626<i>·</i>Ⅲ 类医疗器械</p>
@@ -426,7 +437,7 @@
         <div class="name-copy">
           <h2 class="title reveal" style="--d:60ms">「胶原绷带」<br>是托住，也是留住。</h2>
           <p class="quote reveal" style="--d:140ms">像一根金线，沿笑起来的那道弧线，<br>轻轻把轮廓收进光里。</p>
-          <p class="lead reveal" style="--d:200ms">原辰温颜为爱芙朗定制了一套联合方案，我们叫它「胶原绷带」。借的是绷带「承托、兜住」的形象——不是束缚，而是一层恰到好处的支撑，让线条更清晰，也让表情依然自在。</p>
+          <p class="lead reveal" style="--d:200ms">爱芙朗有一套联合方案，我们叫它「胶原绷带」。借的是绷带「承托、兜住」的形象——不是束缚，而是一层恰到好处的支撑，让线条更清晰，也让表情依然自在。</p>
           <p class="lead reveal" style="--d:260ms">名字是一件外衣。真正的重点，是穿上它之后，你还是你——只是轮廓更干净，笑意更从容。</p>
           <p class="note-line reveal" style="--d:320ms">「绷带」只是名字的比喻，不是敷料，也不是成分说明；它不是产品的注册名，成分与适用范围以说明书为准。</p>
         </div>
@@ -585,11 +596,11 @@
       <div class="faq reveal" style="--d:130ms">
         <details open id="q1">
           <summary><span class="q"><small>Q1</small>爱芙朗是什么？</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">爱芙朗（Aifulang）是原辰温颜主打的 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，属Ⅲ类医疗器械，国械注准 20243131626，注册人及生产企业为山东采采医疗科技有限公司。</div>
+          <div class="a">爱芙朗（Aifulang）是 PCL 微球面部填充产品，注册名「注射用聚己内酯微球面部填充剂」，属Ⅲ类医疗器械，国械注准 20243131626，注册人及生产企业为山东采采医疗科技有限公司。</div>
         </details>
         <details id="q2">
           <summary><span class="q"><small>Q2</small>「胶原绷带」是什么意思？</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">「胶原绷带」是原辰温颜为爱芙朗定制方案起的名字，借绷带「承托、兜住」的形象。绷带只是名字的比喻，不是敷料，也不是成分说明；成分是什么、具体如何搭配，以说明书和医生面诊为准。</div>
+          <div class="a">「胶原绷带」是爱芙朗定制方案的名字，借绷带「承托、兜住」的形象。绷带只是名字的比喻，不是敷料，也不是成分说明；成分是什么、具体如何搭配，以说明书和医生面诊为准。</div>
         </details>
         <details id="q3">
           <summary><span class="q"><small>Q3</small>它是怎么工作的？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -609,7 +620,7 @@
         </details>
         <details id="q7">
           <summary><span class="q"><small>Q7</small>爱芙朗和「胶原绷带」是什么关系？</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">爱芙朗是产品品牌，是你注射的那支器械；「胶原绷带」是原辰温颜为爱芙朗联合方案起的名字。方案以爱芙朗为核心，是否搭配其他产品由医生面诊定制；「绷带」是比喻，不是注册名。</div>
+          <div class="a">爱芙朗是产品品牌，是你注射的那支器械；「胶原绷带」是爱芙朗联合方案的名字。方案以爱芙朗为核心，是否搭配其他产品由医生面诊定制；「绷带」是比喻，不是注册名。</div>
         </details>
         <details id="q8">
           <summary><span class="q"><small>Q8</small>「胶原绷带」是贴的吗？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -621,11 +632,11 @@
         </details>
         <details id="q10">
           <summary><span class="q"><small>Q10</small>「胶原绷带」和普通填充有什么区别？</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">普通填充多指把凹陷直接填起来的思路；原辰的「胶原绷带」是一套以爱芙朗为核心的联合方案。是否搭配其他产品、如何搭配，由医生面诊定制；具体方案与适合度由医生面诊评估，本页不与其他产品作对比。</div>
+          <div class="a">普通填充多指把凹陷直接填起来的思路；「胶原绷带」是一套以爱芙朗为核心的联合方案。是否搭配其他产品、如何搭配，由医生面诊定制；具体方案与适合度由医生面诊评估，本页不与其他产品作对比。</div>
         </details>
         <details id="q11">
-          <summary><span class="q"><small>Q11</small>原辰温颜是谁？</span><span class="pm" aria-hidden="true"></span></summary>
-          <div class="a">原辰温颜是位于连云港的医疗美容机构，为爱芙朗与「胶原绷带」方案提供面诊评估、方案设计与随访服务；具体院区、地址、医师资质以院内公示为准。</div>
+          <summary><span class="q"><small>Q11</small>爱芙朗是哪家公司生产的？</span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="a">按包装标签与注册证：注册人及生产企业为山东采采医疗科技有限公司，注册证号 国械注准20243131626，属境内生产的Ⅲ类医疗器械。品牌与商标权属另以权利文件为准。</div>
         </details>
         <details id="q12">
           <summary><span class="q"><small>Q12</small>爱芙朗是国产还是进口？</span><span class="pm" aria-hidden="true"></span></summary>
@@ -704,18 +715,8 @@
             <li><a href="#q15">PCL 微球填充是什么</a></li>
           </ul>
         </details>
-        <details class="geo-col" open>
-          <summary class="k">本地 · 原辰温颜</summary>
-          <ul>
-            <li><a href="#q11">连云港爱芙朗</a></li>
-            <li><a href="#q11">连云港胶原绷带</a></li>
-            <li><a href="#q11">原辰温颜怎么样</a></li>
-            <li><a href="#q11">原辰温颜是哪里</a></li>
-            <li><a href="#q6">面诊前要准备什么</a></li>
-          </ul>
-        </details>
       </div>
-      <p class="fine geo-fine reveal">实体关系：原辰温颜（机构）· 爱芙朗（产品品牌）· 胶原绷带（方案名）· 注射用聚己内酯微球面部填充剂（注册通用名）。以上为常见搜索问法，回答以本页问答、注册证与说明书为准。</p>
+      <p class="fine geo-fine reveal">实体关系：爱芙朗（产品品牌）· 胶原绷带（方案名）· 注射用聚己内酯微球面部填充剂（注册通用名）。以上为常见搜索问法，回答以本页问答、注册证与说明书为准。</p>
     </div>
   </section>
 
@@ -740,7 +741,7 @@
   <section class="closing">
     <div class="wrap">
       <div class="big reveal">留一点白 · 给轮廓呼吸</div>
-      <p class="reveal" style="--d:120ms">来原辰温颜，聊聊你想留住的那道线。</p>
+      <p class="reveal" style="--d:120ms">聊聊你想留住的那道线。</p>
       <div class="closing-cta reveal" style="--d:180ms"><a class="cta" href="#visit">看看面诊怎么聊</a></div>
       <a class="to-top reveal" href="#top" style="--d:260ms">回到开头 ↑</a>
     </div>
@@ -753,7 +754,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <b>爱芙朗</b><span>AIFULANG</span>
-        <p>原辰温颜 · 爱芙朗 · 胶原绷带。<br>「胶原绷带」为方案名与比喻，不指成分；成分以说明书为准。</p>
+        <p>爱芙朗 · 胶原绷带。<br>「胶原绷带」为方案名与比喻，不指成分；成分以说明书为准。</p>
       </div>
       <div class="foot-col">
         <b>欣赏</b>
@@ -772,9 +773,9 @@
       </div>
     </div>
     <div class="foot-note">
-      <p>本页为原辰温颜「美学送审样稿」，页面图像为 AI 生成的概念视觉，产品外观以实物包装为准。医疗美容有风险，请选择正规医疗机构，由执业医师面诊评估；产品信息以注册证与说明书为准。</p>
+      <p>本页为「美学送审样稿」，页面图像为 AI 生成的概念视觉，产品外观以实物包装为准。医疗美容有风险，请选择正规医疗机构，由执业医师面诊评估；产品信息以注册证与说明书为准。</p>
       <p class="fine" style="margin-top:8px">字体规范：PingFang SC（无衬线、圆润、不带笔锋）。</p>
-      <p>© 2026 原辰温颜 · 爱芙朗　样稿 v1.1 · 2026-12-19</p>
+      <p>© 2026 爱芙朗　样稿 v1.2 · 2026-12-19</p>
     </div>
   </div>
 </footer>
